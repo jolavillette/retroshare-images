@@ -12,7 +12,7 @@
 {"i":10,"f":["images/help/natred.png"],"a":["Home, help, about"],"u":["help/content/en/connectfriends.html: 54"],"b":"defnax","d":"2012-02-07","c":"fb7bc3e832","r":["Kept","picture of RetroShare itself",0]},
 {"i":11,"f":["images/logo/logo_24.png"],"a":["Home, help, about"],"u":["help/browser/helpbrowser.ui: 18"],"b":"defnax","d":"2014-02-28","c":"ddf811f80a","r":["Kept","RetroShare logo",0]},
 {"i":12,"f":["images/logo/logo_splash.png"],"a":["Home, help, about","Main window"],"u":["AboutWidget.cpp: 220","main.cpp: 637"],"b":"defnax","d":"2014-02-28","c":"ddf811f80a","r":["Kept","RetroShare logo",0]},
-{"i":13,"f":["images/network_map.png"],"a":["Home, help, about"],"u":["HomePage.cpp: 129"],"b":"csoler","d":"2017-02-22","c":"dc51911fce","r":["Drawn for RetroShare","",1]},
+{"i":13,"f":["images/network_map.png"],"a":["Home, help, about"],"u":["HomePage.cpp: 129"],"b":"csoler","d":"2017-02-22","c":"dc51911fce","r":["Kept","made by csoler for RetroShare (AGPL)",0]},
 {"i":14,"f":["images/user/add_user24.png"],"a":["Home, help, about","Main window","Statistics"],"u":["GetStartedDialog.ui: 165","MainWindow.ui: 135","statistics/StatisticsWindow.ui: 61"],"b":"defnax","d":"2008-07-04","c":"aba2630165","r":["Kept","from Crystal Project (LGPL)",0]},
 {"i":15,"f":["images/user/invite24.png"],"a":["Home, help, about","Mail"],"u":["GetStartedDialog.ui: 89","msgs/MessageModel.cpp: 633"],"b":"defnax","d":"2012-01-24","c":"69dea0e845","r":["Kept","from Crystal Project (LGPL)",0]},
 {"i":16,"f":["icons/png/newsfeed2.png"],"a":["Activity and notifications","Boards"],"u":["NewsFeed.ui: 62","Posted/BoardPostDisplayWidget.cpp: 55"],"b":"defnax","d":"2019-10-09","c":"2df4a1a3e8","r":["Material Design Icons (Apache 2.0)","newspaper-variant-outline",1]},
