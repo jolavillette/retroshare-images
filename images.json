@@ -752,5 +752,5 @@
 {"i":750,"f":["images/user/user_request16.png"],"a":[],"u":[],"b":"thunder2","d":"2012-05-05","c":"b81a911793","r":["Not used, to be removed","",0]},
 {"i":751,"f":["images/user/user_request_unknown48.png"],"a":[],"u":[],"b":"thunder2","d":"2012-03-29","c":"fae86aff3b","r":["Not used, to be removed","",0]},
 {"i":752,"f":["images/warning_16x16.png"],"a":[],"u":[],"b":"drbob","d":"2007-11-15","c":"935745a08e","r":["Not used, to be removed","",0]},
-{"i":753,"f":["retroshare-service/src/logo.icns"],"a":[],"u":[],"b":"defnax","d":"2023-12-18","c":"6f982a20ba","r":["Not used, to be removed","",0]}
+{"i":753,"f":["retroshare-service/src/logo.icns"],"a":["Program icon and installation"],"u":["retroshare-service/src"],"b":"defnax","d":"2023-12-18","c":"6f982a20ba","r":["Kept","RetroShare logo",0]}
 ]
